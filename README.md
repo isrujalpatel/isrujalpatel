@@ -80,11 +80,20 @@ Agriculture assistance web application.
 
 ## 📊 GitHub Analytics
 
-- GitHub Stats
-- Top Languages
-- GitHub Streak
-- Activity Graph
-- LeetCode Heatmap
+GitHub Stats
+https://github-readme-stats-fast.vercel.app/api?username=isrujalpatel...
+
+Top Languages
+https://github-readme-stats-fast.vercel.app/api/top-langs/?username=isrujalpatel...
+
+GitHub Streak
+https://github-readme-streak-stats-eight.vercel.app/?user=isrujalpatel...
+
+Activity Graph
+https://github-readme-activity-graph.vercel.app/graph?username=isrujalpatel...
+
+LeetCode Card
+https://leetcard.jacoblin.cool/isrujalpatel?theme=dark&font=Noto%20Sans&ext=heatmap
 
 ---
 
