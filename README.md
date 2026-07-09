@@ -78,23 +78,30 @@ Agriculture assistance web application.
 
 ---
 
-## 📊 GitHub Analytics
+<div align="center">
 
-GitHub Stats
-https://github-readme-stats-fast.vercel.app/api?username=isrujalpatel...
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=isrujalpatel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
 
-Top Languages
-https://github-readme-stats-fast.vercel.app/api/top-langs/?username=isrujalpatel...
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=isrujalpatel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 
-GitHub Streak
-https://github-readme-streak-stats-eight.vercel.app/?user=isrujalpatel...
+</div>
 
-Activity Graph
-https://github-readme-activity-graph.vercel.app/graph?username=isrujalpatel...
+<div align="center">
 
-LeetCode Card
-https://leetcard.jacoblin.cool/isrujalpatel?theme=dark&font=Noto%20Sans&ext=heatmap
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=isrujalpatel&theme=tokyonight&hide_border=true"/>
 
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=isrujalpatel&theme=tokyo-night&hide_border=true"/>
+
+</div>
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/isrujalpatel?theme=dark&font=Noto%20Sans&ext=heatmap"/>
+
+</div>
 ---
 
 ## 🎓 Education
