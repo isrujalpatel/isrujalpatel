@@ -1,16 +1,108 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**isrujalpatel/isrujalpatel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+███████╗██████╗ ██╗   ██╗     ██╗ █████╗ ██╗     
+██╔════╝██╔══██╗██║   ██║     ██║██╔══██╗██║     
+███████╗██████╔╝██║   ██║     ██║███████║██║     
+╚════██║██╔══██╗██║   ██║██   ██║██╔══██║██║     
+███████║██║  ██║╚██████╔╝╚█████╔╝██║  ██║███████╗
+╚══════╝╚═╝  ╚═╝ ╚═════╝  ╚════╝ ╚═╝  ╚═╝╚══════╝
+```
 
-Here are some ideas to get you started:
+# Hey there! 👋 I'm Srujal Patel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Software Developer & AI/ML Enthusiast
+
+**Machine Learning · Artificial Intelligence · Backend Development**
+
+> *"Learn. Build. Improve. Repeat."*
+
+🌍 **Thanasavali, Gujarat - 389230, India** &nbsp;|&nbsp; 💼 **Open to Internships & Placement Opportunities**
+
+<p>
+  <a href="https://www.linkedin.com/in/srujal-patel-1b3820313"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/isrujalpatel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/isrujalpatel"><img src="https://img.shields.io/badge/LeetCode-272%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="mailto:officialsrujal@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=isrujalpatel&label=Profile+Views&color=0e75b6&style=flat"/>
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+```python
+class SrujalPatel:
+    def __init__(self):
+        self.name = "Srujal Patel"
+        self.role = "Software Developer & AI/ML Enthusiast"
+        self.university = "CSPIT, CHARUSAT"
+        self.cgpa = "7.12 / 10.0"
+        self.location = "Thanasavali, Gujarat - 389230, India"
+        self.focus = ["Machine Learning", "Artificial Intelligence", "DSA", "Backend Development"]
+        self.currently = "Building AI-powered products & preparing for placements"
+        self.fun_fact = "I enjoy solving LeetCode problems and Formula 1."
+
+    def motto(self):
+        return "Build products that solve real problems."
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+C++ • Python • JavaScript • SQL • HTML • CSS
+
+### 🧠 AI / ML
+Scikit-Learn • Pandas • NumPy • Data Analysis • LLM Integration
+
+### ⚙️ Backend
+FastAPI • PostgreSQL • Supabase • MySQL
+
+### 🛠️ Tools
+Git • GitHub • VS Code • Render • Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 DataXpert
+AI-powered Business Analytics Platform.
+
+### 🌾 AgriCare
+Agriculture assistance web application.
+
+---
+
+## 📊 GitHub Analytics
+
+- GitHub Stats
+- Top Languages
+- GitHub Streak
+- Activity Graph
+- LeetCode Heatmap
+
+---
+
+## 🎓 Education
+
+**B.Tech Computer Science & Engineering**  
+CSPIT, CHARUSAT (2023–2027)
+
+**CGPA: 7.12 / 10.0**
+
+---
+
+## 📫 Connect
+
+- GitHub: https://github.com/isrujalpatel
+- LinkedIn: https://www.linkedin.com/in/srujal-patel-1b3820313
+- Email: officialsrujal@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
